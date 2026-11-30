@@ -1,5 +1,7 @@
 # Albatross MGMT PostgreSQL
 
+> 신규 설치와 개발은 [통합 저장소 `albatross-mgmt`](https://github.com/Albatross-1/albatross-mgmt)에서 진행합니다. 이 저장소에서는 통합 이전 소스와 릴리스를 확인할 수 있습니다.
+
 관리 API의 CCE 점검 큐·현재 판정, 복구 사고 기록과 관리 화면의 데모 데이터를 관리합니다. [DB 구성도와 ERD](docs/schema.md)
 
 | 파일 | 내용 |
